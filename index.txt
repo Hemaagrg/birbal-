@@ -1,1 +1,2 @@
 A : This is my first edit. 
+B : This is my second edit.
